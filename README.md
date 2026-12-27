@@ -4,7 +4,7 @@
 <img alt="3dgifmaker96391" src="https://github.com/user-attachments/assets/bec25da3-d77b-467f-96cb-687c723ac37b" />
 
 
-<sup>pokémon, pokéspe, poképasta, homestuck, tf2 and ride the cyclone encouraged to interact</sup>
+<sup>pokémon, pokéspe, poképasta, homestuck, mp100 and ride the cyclone encouraged to interact</sup>
 
 [ᓚᘏᗢ](https://github.com/cherrygrovecity/)
 
